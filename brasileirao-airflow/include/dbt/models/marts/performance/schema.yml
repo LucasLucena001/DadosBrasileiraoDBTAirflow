@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: resumo_times_teste
+    description: "Resumo simples por time para validar execução do dbt via Airflow"
+    columns:
+      - name: time_id
+        tests: [not_null]
+      - name: time_nome
+        tests: [not_null]
+      - name: jogos
+        tests: [not_null]
+      - name: pontos
+        tests: [not_null]
+
+
+

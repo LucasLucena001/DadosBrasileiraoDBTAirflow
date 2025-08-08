@@ -1,0 +1,28 @@
+version: 2
+
+models:
+  - name: mart_teste_publicacao
+    description: "Mart de teste para validar a DAG unificada de publicação"
+    columns:
+      - name: time_nome
+        tests: [not_null]
+      - name: jogos
+        tests: [not_null]
+      - name: pontos
+        tests: [not_null]
+
+version: 2
+
+models:
+  - name: teste_dbt_pipeline
+    description: "Modelo de teste para validar execução do dbt pelo Airflow"
+    columns:
+      - name: status
+        tests:
+          - not_null
+      - name: executed_at
+        tests:
+          - not_null
+
+
+

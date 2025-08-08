@@ -1,0 +1,53 @@
+TABELAS PARA MIGRAR PARA POSTGRESQL
+==================================================
+
+DIMENSÕES:
+  ✅ dim_arbitros.xlsx → dim_arbitros
+     Árbitros do campeonato (45 registros)
+
+  ✅ dim_estadios.xlsx → dim_estadios
+     Estádios brasileiros (18 registros)
+
+  ✅ dim_eventos.xlsx → dim_eventos
+     Tipos de eventos (gol, cartão, etc) (18 registros)
+
+  ✅ dim_jogadores.xlsx → dim_jogadores
+     Jogadores dos times (419 registros)
+
+  ✅ dim_posicao.xlsx → dim_posicao
+     Posições táticas (13 registros)
+
+  ✅ dim_rodada.xlsx → dim_rodada
+     Rodadas do campeonato (38 registros)
+
+  ✅ dim_tecnicos.xlsx → dim_tecnicos
+     Técnicos dos times (20 registros)
+
+  ✅ dim_time.xlsx → dim_time
+     Times da Série A (20 registros)
+
+FATOS:
+  ✅ fato_arbitragem.xlsx → fato_arbitragem
+     Designações de arbitragem (380 registros)
+
+  ✅ fato_escalacao.xlsx → fato_escalacao
+     Escalações dos jogos (12,401 registros)
+
+  ✅ fato_estatisticas_jogador.xlsx → fato_estatisticas_jogador
+     Performance individual por jogo (2,321 registros)
+
+  ✅ fato_eventos_jogo.xlsx → fato_eventos_jogo
+     Eventos dos jogos (gols, cartões) (839 registros)
+
+  ✅ fato_jogos.xlsx → fato_jogos
+     Confrontos e resultados (380 registros)
+
+AGREGADAS:
+  ✅ tabela_artilharia.xlsx → tabela_artilharia
+     Ranking de artilheiros (146 registros)
+
+  ✅ tabela_classificacao.xlsx → tabela_classificacao
+     Classificação atual do campeonato (20 registros)
+
+
+TOTAL: 15 tabelas com 17,078 registros

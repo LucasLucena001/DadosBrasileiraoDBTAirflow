@@ -1,0 +1,19 @@
+airflow:
+  connections:
+    - conn_id: postgres_brasileirao
+      conn_type: postgres
+      conn_host: host.docker.internal
+      conn_schema: brasileirao_db
+      conn_login: ${POSTGRES_USER}
+      conn_password: ${POSTGRES_PASSWORD}
+      conn_port: 5433
+      conn_extra: {}
+  variables:
+    - variable_name: DBT_PROJECT_DIR
+      variable_value: /usr/local/airflow/include/dbt
+    - variable_name: DBT_TARGET
+      variable_value: dev
+    - variable_name: DBT_SELECTOR
+      variable_value: marts
+
+

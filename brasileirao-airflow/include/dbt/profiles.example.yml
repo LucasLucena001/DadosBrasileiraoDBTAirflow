@@ -1,0 +1,25 @@
+brasileirao:
+  outputs:
+    dev:
+      type: postgres
+      host: ${DB_HOST}
+      user: ${DB_USER}
+      password: ${DB_PASSWORD}
+      port: ${DB_PORT}
+      dbname: ${DB_NAME}
+      schema: dbt_dev
+      threads: 4
+      keepalives_idle: 0
+    prod:
+      type: postgres
+      host: ${DB_HOST}
+      user: ${DB_USER}
+      password: ${DB_PASSWORD}
+      port: ${DB_PORT}
+      dbname: ${DB_NAME}
+      schema: dbt_prod
+      threads: 8
+      keepalives_idle: 0
+  target: dev
+
+

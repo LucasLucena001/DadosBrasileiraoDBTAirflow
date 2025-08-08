@@ -1,0 +1,22 @@
+# Secrets and local config
+.env
+profiles.yml
+brasileirao-airflow/airflow_settings.yaml
+brasileirao-airflow/include/dbt/profiles.yml
+
+# DBT and build artifacts
+target/
+logs/
+**/__pycache__/
+*.log
+*.msgpack
+*.gpickle
+*.pyc
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+
